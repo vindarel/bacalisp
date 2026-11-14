@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- unpoly -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/unpoly@3.15.0/unpoly.css">
+        <script src="https://cdn.jsdelivr.net/npm/unpoly@3.15.0/unpoly.js" defer></script>
+        <link rel="stylesheet" href="your-styles.css" />
+        <script src="your-scripts.js" defer></script>
+
+        <!-- classless CSS -->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+        >
+
+    </head>
+    <body class="container">
+        <!-- Use Unpoly attributes in your HTML -->
+        <a href="/page" up-follow>Go to page</a>
+
+        <nav>
+            <a href="/pages/a" up-target="article">A</a>
+            <a href="/pages/b" up-target="article">B</a>
+        </nav>
+
+        <article>
+            Page A
+        </article>
+
+        <!-- overlays? -->
+        <a href="/users/new" up-layer="new">Add user</a>
+
+    </body>
+</html>

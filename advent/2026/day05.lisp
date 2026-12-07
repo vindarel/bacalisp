@@ -49,7 +49,8 @@
 
 (defun parse-button (s)
   ;; I felt like writing a lil' parser…
-  ;; using ppcre to catch numbers would be shorter.
+  ;; using ppcre to catch numbers would be shorter
+  ;; or just take a substring, there are only 1-digit numbers lol.
   (loop for char across s
         for button = nil
         with nb
